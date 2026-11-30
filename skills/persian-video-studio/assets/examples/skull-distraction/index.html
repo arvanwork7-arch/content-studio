@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="fa" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Skull DO Reel</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/"
+        }
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: "AbarHigh";
+        src: url("assets/fonts/AbarHigh-Bold.otf") format("opentype");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "AbarHigh";
+        src: url("assets/fonts/AbarHigh-Black.otf") format("opentype");
+        font-weight: 900;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .photo {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+      .en {
+        font-family: "Segoe UI", Arial, sans-serif;
+        direction: ltr;
+      }
+
+      /* ---------- 3D ---------- */
+      #three-wrap {
+        position: absolute;
+        inset: 0;
+      }
+      #three-layer {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        display: block;
+      }
+      #vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(120% 75% at 55% 48%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.55) 100%);
+      }
+      .label {
+        position: absolute;
+        left: 64px;
+        top: 1340px;
+        color: #f2f2f2;
+        font-weight: 600;
+        font-size: 44px;
+        line-height: 1.18;
+        letter-spacing: 0.01em;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
+        text-align: left;
+      }
+      .label .accent {
+        display: block;
+        width: 64px;
+        height: 4px;
+        margin-bottom: 18px;
+        border-radius: 2px;
+      }
+      #lbl-def .accent {
+        background: #ff3b30;
+      }
+      #lbl-adv .accent {
+        background: #c46bff;
+      }
+      #lbl-4m .accent {
+        background: #ffffff;
+      }
+      #chev {
+        position: absolute;
+        left: 78px;
+        top: 1010px;
+        width: 220px;
+        height: 70px;
+      }
+      #chev svg {
+        position: absolute;
+        top: 0;
+        width: 46px;
+        height: 70px;
+      }
+
+      /* ---------- scan ---------- */
+      #scan-mesh {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+      #scan-line {
+        position: absolute;
+        top: 300px;
+        left: 0;
+        width: 4px;
+        height: 1140px;
+        background: #b8fdff;
+        box-shadow: 0 0 18px 6px rgba(80, 240, 255, 0.75), 0 0 60px 20px rgba(60, 200, 255, 0.35);
+      }
+      #scan-hud {
+        position: absolute;
+        left: 70px;
+        top: 300px;
+        width: 940px;
+        height: 1140px;
+      }
+      .corner {
+        position: absolute;
+        width: 70px;
+        height: 70px;
+        border-color: rgba(150, 250, 255, 0.85);
+        border-style: solid;
+        border-width: 0;
+      }
+      .c-tl {
+        left: 0;
+        top: 0;
+        border-left-width: 4px;
+        border-top-width: 4px;
+      }
+      .c-tr {
+        right: 0;
+        top: 0;
+        border-right-width: 4px;
+        border-top-width: 4px;
+      }
+      .c-bl {
+        left: 0;
+        bottom: 0;
+        border-left-width: 4px;
+        border-bottom-width: 4px;
+      }
+      .c-br {
+        right: 0;
+        bottom: 0;
+        border-right-width: 4px;
+        border-bottom-width: 4px;
+      }
+      #scan-read {
+        position: absolute;
+        left: 0;
+        top: 1160px;
+        color: #b8fdff;
+        font-size: 32px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+      }
+
+      /* ---------- morph clips ---------- */
+      .morph {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+
+      /* ---------- eye overlays ---------- */
+      .zoom {
+        position: absolute;
+        inset: 0;
+      }
+      .eyelab {
+        position: absolute;
+        width: 300px;
+        margin-left: -150px;
+        text-align: center;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+      }
+
+      /* ---------- wipe ---------- */
+      #wipe-line {
+        position: absolute;
+        left: 0;
+        width: 1080px;
+        height: 4px;
+        margin-top: -2px;
+        background: #fff;
+        box-shadow: 0 0 16px 5px rgba(255, 255, 255, 0.7), 0 0 50px 16px rgba(160, 220, 255, 0.35);
+      }
+      .wipe-tag {
+        position: absolute;
+        left: 60px;
+        color: #fff;
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+      }
+
+      /* ---------- before / after ---------- */
+      .ba-tag {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 1440px;
+        text-align: center;
+        color: #fff;
+        font-size: 64px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-shadow: 0 3px 16px rgba(0, 0, 0, 0.85);
+      }
+      #ba-flash {
+        position: absolute;
+        inset: 0;
+        background: #fff;
+        opacity: 0;
+      }
+
+      /* ---------- brand ---------- */
+      #brand {
+        position: absolute;
+        left: 50%;
+        top: 1596px;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        direction: rtl;
+        padding: 12px 26px 12px 14px;
+        border-radius: 26px;
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+      }
+      #brand .logo {
+        width: 92px;
+        height: 92px;
+        border-radius: 18px;
+        border: 3px dashed rgba(47, 93, 63, 0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(47, 93, 63, 0.75);
+        font-family: "AbarHigh", sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+        padding-top: 5px;
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+      #brand .names {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        font-family: "AbarHigh", sans-serif;
+        color: #2f5d3f;
+        line-height: 1.25;
+      }
+      #brand .n1 {
+        font-weight: 700;
+        font-size: 26px;
+        color: #4c6b57;
+        padding-top: 4px;
+      }
+      #brand .n2 {
+        font-weight: 900;
+        font-size: 40px;
+      }
+      #ai-tag {
+        position: absolute;
+        left: 50%;
+        top: 214px;
+        transform: translateX(-50%);
+        white-space: nowrap;
+        font-family: "AbarHigh", sans-serif;
+        font-weight: 700;
+        font-size: 28px;
+        line-height: 1.25;
+        color: rgba(255, 255, 255, 0.92);
+        background: rgba(0, 0, 0, 0.45);
+        border: 2px solid rgba(255, 255, 255, 0.35);
+        border-radius: 999px;
+        padding: 11px 28px 7px;
+        direction: rtl;
+      }
+
+      /* ---------- end card ---------- */
+      #s-end {
+        background: radial-gradient(90% 60% at 50% 42%, #ffffff 0%, #f4f1ea 60%, #e8e2d6 100%);
+      }
+      #end-logo {
+        position: absolute;
+        left: 50%;
+        top: 520px;
+        width: 520px;
+        height: 520px;
+        margin-left: -260px;
+        border-radius: 48px;
+        border: 5px dashed rgba(47, 93, 63, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(47, 93, 63, 0.6);
+        font-family: "AbarHigh", sans-serif;
+        font-weight: 700;
+        font-size: 56px;
+        padding-top: 10px;
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+      #end-n1 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 1120px;
+        text-align: center;
+        font-family: "AbarHigh", sans-serif;
+        font-weight: 700;
+        font-size: 50px;
+        color: #4c6b57;
+        direction: rtl;
+      }
+      #end-n2 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 1196px;
+        text-align: center;
+        font-family: "AbarHigh", sans-serif;
+        font-weight: 900;
+        font-size: 92px;
+        color: #2f5d3f;
+        direction: rtl;
+      }
+      #end-sweep {
+        position: absolute;
+        top: 0;
+        left: -400px;
+        width: 260px;
+        height: 1920px;
+        background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0) 100%);
+        transform: skewX(-18deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60" data-width="1080" data-height="1920">
+      <!-- S1 face scan (before profile) -->
+      <div id="s-scan" class="scene clip" data-start="0" data-duration="3.4" data-track-index="1">
+        <img id="scan-photo" class="photo" src="assets/images/child-before-profile.webp" alt="" />
+        <img id="scan-mesh" src="assets/scan-mesh.svg" alt="" />
+        <div id="scan-line"></div>
+        <div id="scan-hud" class="en">
+          <div class="corner c-tl"></div>
+          <div class="corner c-tr"></div>
+          <div class="corner c-bl"></div>
+          <div class="corner c-br"></div>
+          <div id="scan-read">3D SCAN <span id="scan-pct">0</span>%</div>
+        </div>
+      </div>
+
+      <!-- S2/S3 the 3D surgery -->
+      <div id="three-wrap" class="clip" data-start="6.8" data-duration="30.8" data-track-index="2">
+        <canvas id="three-layer" width="1080" height="1920"></canvas>
+        <div id="vignette" aria-hidden="true" data-layout-ignore></div>
+        <div id="lbl-def" class="label en"><span class="accent"></span>Maxillomalar<br />Deficiency</div>
+        <div id="lbl-adv" class="label en"><span class="accent"></span>Maxillomalar<br />Advancement</div>
+        <div id="lbl-4m" class="label en"><span class="accent"></span>After 4 months</div>
+        <div id="chev" aria-hidden="true" data-layout-ignore>
+          <svg style="left: 0" viewBox="0 0 46 70"><path d="M34 6 L10 35 L34 64" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <svg style="left: 44px" viewBox="0 0 46 70"><path d="M34 6 L10 35 L34 64" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <svg style="left: 88px" viewBox="0 0 46 70"><path d="M34 6 L10 35 L34 64" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          <svg style="left: 132px" viewBox="0 0 46 70"><path d="M34 6 L10 35 L34 64" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </div>
+      </div>
+
+      <!-- AI morphs (Seedance 2.5): photo -> live 3D skull, and back to the healed face -->
+      <video id="morph1" class="clip morph" src="assets/video/morph1.mp4" data-start="3.2" data-duration="4.0" data-track-index="3" muted playsinline></video>
+      <video id="morph2" class="clip morph" src="assets/video/morph2.mp4" data-start="33.2" data-duration="4.0" data-track-index="3" muted playsinline></video>
+      <div id="s-afterprof" class="scene clip" data-start="37.0" data-duration="1.2" data-track-index="4">
+        <img class="photo" src="assets/images/child-after-profile.webp" alt="" />
+      </div>
+
+      <!-- S5 before front: exophthalmos -->
+      <div id="s-exo" class="scene clip" data-start="37.6" data-duration="4.2" data-track-index="1">
+        <div id="exo-zoom" class="zoom">
+          <img class="photo" src="assets/images/child-before-front.webp" alt="" />
+          <svg id="exo-svg" width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0" aria-hidden="true">
+            <line id="exo-h" x1="280" y1="908" x2="820" y2="908" stroke="#ff3b30" stroke-width="3" stroke-dasharray="12 9" />
+            <line id="exo-v1" x1="410" y1="820" x2="410" y2="1210" stroke="#ff3b30" stroke-width="3" stroke-dasharray="12 9" />
+            <line id="exo-v2" x1="688" y1="820" x2="688" y2="1210" stroke="#ff3b30" stroke-width="3" stroke-dasharray="12 9" />
+            <circle id="exo-c1" cx="410" cy="908" r="92" fill="none" stroke="#ff3b30" stroke-width="4" />
+            <circle id="exo-c2" cx="688" cy="908" r="92" fill="none" stroke="#ff3b30" stroke-width="4" />
+          </svg>
+          <div id="exo-l1" class="eyelab en" style="left: 410px; top: 1012px">Exophthalmos</div>
+          <div id="exo-l2" class="eyelab en" style="left: 688px; top: 1012px">Exophthalmos</div>
+        </div>
+      </div>
+
+      <!-- S6 after front: normal eyes -->
+      <div id="s-norm" class="scene clip" data-start="41.6" data-duration="4.0" data-track-index="2">
+        <div id="norm-zoom" class="zoom">
+          <img class="photo" src="assets/images/child-after-front.webp" alt="" />
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0" aria-hidden="true">
+            <line id="norm-h" x1="290" y1="952" x2="810" y2="952" stroke="#5dff9a" stroke-width="3" stroke-dasharray="12 9" />
+            <circle id="norm-c1" cx="420" cy="952" r="82" fill="none" stroke="#5dff9a" stroke-width="4" />
+            <circle id="norm-c2" cx="678" cy="952" r="82" fill="none" stroke="#5dff9a" stroke-width="4" />
+          </svg>
+          <div id="norm-l1" class="eyelab en" style="left: 420px; top: 1050px">Normal eye</div>
+          <div id="norm-l2" class="eyelab en" style="left: 678px; top: 1050px">Normal eye</div>
+        </div>
+      </div>
+
+      <!-- S7 profile wipe -->
+      <div id="s-wipe" class="scene clip" data-start="45.4" data-duration="5.4" data-track-index="1">
+        <img class="photo" src="assets/images/child-before-profile.webp" alt="" />
+        <img id="wipe-after" class="photo" src="assets/images/child-after-profile.webp" alt="" />
+        <div id="wipe-line"></div>
+        <div id="wipe-a" class="wipe-tag en">AFTER</div>
+        <div id="wipe-b" class="wipe-tag en">BEFORE</div>
+      </div>
+
+      <!-- S8 before / after front -->
+      <div id="s-ba" class="scene clip" data-start="50.6" data-duration="5.6" data-track-index="2">
+        <div id="ba-before" class="scene">
+          <img class="photo" src="assets/images/child-before-front.webp" alt="" />
+          <div class="ba-tag en">Before</div>
+        </div>
+        <div id="ba-after" class="scene">
+          <img class="photo" src="assets/images/child-after-front.webp" alt="" />
+          <div class="ba-tag en">After</div>
+        </div>
+        <div id="ba-flash" aria-hidden="true" data-layout-ignore></div>
+      </div>
+
+      <!-- S9 end card -->
+      <div id="s-end" class="scene clip" data-start="55.9" data-duration="4.1" data-track-index="1">
+        <div id="end-logo">لوگو</div>
+        <div id="end-n1">جراح فک و صورت</div>
+        <div id="end-n2">دکتر romeo</div>
+        <div id="end-sweep" aria-hidden="true" data-layout-ignore></div>
+      </div>
+
+      <!-- always-on brand + AI note -->
+      <div id="brand">
+        <div class="logo" id="brand-logo">لوگو</div>
+        <div class="names">
+          <span class="n1">جراح فک و صورت</span>
+          <span class="n2">دکتر romeo</span>
+        </div>
+      </div>
+      <div id="ai-tag">تصویر نمایشی، ساخته‌شده با هوش مصنوعی</div>
+
+      <audio id="a-music" src="assets/audio/music-bed.mp3" data-start="0" data-duration="60" data-track-index="20"></audio>
+      <audio id="a-sfx" src="assets/audio/sfx-mix.mp3" data-start="0" data-duration="60" data-track-index="21"></audio>
+    </div>
+
+    <script>
+      // ---- brand: drop the logo file at this path (PNG with transparent or white background) ----------------------
+      const BRAND = { logo: "assets/brand/logo.png" };
+      (function applyLogo() {
+        const img = new Image();
+        img.onload = () => {
+          for (const id of ["brand-logo", "end-logo"]) {
+            const el = document.getElementById(id);
+            el.textContent = "";
+            el.style.border = "none";
+            el.style.backgroundImage = `url("${BRAND.logo}")`;
+          }
+        };
+        img.src = BRAND.logo;
+      })();
+
+      const tl = gsap.timeline({ paused: true });
+      const hide = ["#lbl-def", "#lbl-adv", "#lbl-4m", "#chev", "#brand", "#ai-tag", "#scan-mesh", "#scan-hud", "#scan-line"];
+      gsap.set(hide, { opacity: 0 });
+
+      // ===== S1 face scan 0 - 3.4 (the photo stays at scale 1: it is the morph's first frame) =====
+      tl.fromTo("#scan-photo", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out" }, 0);
+      tl.to(["#scan-hud", "#scan-line"], { opacity: 1, duration: 0.3 }, 0.4);
+      tl.fromTo("#scan-hud", { scale: 1.06 }, { scale: 1, duration: 0.5, ease: "power2.out" }, 0.4);
+      tl.fromTo("#scan-line", { x: 60 }, { x: 1010, duration: 2.0, ease: "power1.inOut" }, 0.5);
+      tl.fromTo("#scan-mesh", { opacity: 1, clipPath: "inset(0% 94% 0% 0%)" }, { opacity: 1, clipPath: "inset(0% 0% 0% 0%)", duration: 2.0, ease: "power1.inOut" }, 0.5);
+      const pct = { v: 0 };
+      tl.to(pct, { v: 100, duration: 2.0, ease: "power1.inOut", onUpdate: () => (document.getElementById("scan-pct").textContent = Math.round(pct.v)) }, 0.5);
+      tl.to("#scan-line", { opacity: 0, duration: 0.25 }, 2.5);
+      tl.to(["#scan-hud", "#scan-mesh"], { opacity: 0, duration: 0.5 }, 2.6);
+
+      // ===== 3D section labels (the 3D itself is driven by assets/js/skull-scene.js, tau = t - 7.2) =====
+      tl.fromTo("#lbl-def", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 8.6);
+      tl.fromTo("#lbl-def .accent", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 8.7);
+      tl.to("#lbl-def", { opacity: 0, x: -20, duration: 0.35, ease: "power2.in" }, 10.8);
+      tl.fromTo("#lbl-adv", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 16.4);
+      tl.fromTo("#lbl-adv .accent", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 16.5);
+      tl.to("#chev", { opacity: 1, duration: 0.3 }, 16.4);
+      tl.fromTo("#chev svg", { opacity: 0.18 }, { opacity: 1, duration: 0.22, ease: "none", stagger: { each: 0.12, from: "end", repeat: 17, yoyo: true } }, 16.45);
+      tl.to(["#lbl-adv", "#chev"], { opacity: 0, duration: 0.4 }, 21.2);
+      tl.fromTo("#lbl-4m", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 24.2);
+      tl.fromTo("#lbl-4m .accent", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 24.3);
+      tl.to("#lbl-4m", { opacity: 0, duration: 0.4 }, 27.8);
+
+      // ===== S5 exophthalmos 37.6 - 41.8 =====
+      tl.fromTo("#s-exo", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 37.6);
+      tl.fromTo("#exo-zoom", { scale: 1, transformOrigin: "549px 908px" }, { scale: 1.3, duration: 4.2, ease: "power1.inOut" }, 37.6);
+      gsap.set(["#exo-h", "#exo-v1", "#exo-v2"], { opacity: 0 });
+      gsap.set(["#exo-c1", "#exo-c2"], { opacity: 0, transformOrigin: "50% 50%" });
+      gsap.set(["#exo-l1", "#exo-l2"], { opacity: 0 });
+      tl.fromTo("#exo-h", { opacity: 1, attr: { x2: 280 } }, { opacity: 1, attr: { x2: 820 }, duration: 0.6, ease: "power2.out" }, 38.4);
+      tl.fromTo(["#exo-v1", "#exo-v2"], { opacity: 1, attr: { y2: 820 } }, { opacity: 1, attr: { y2: 1210 }, duration: 0.6, ease: "power2.out", stagger: 0.1 }, 38.8);
+      tl.fromTo(["#exo-c1", "#exo-c2"], { opacity: 1, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.2)", stagger: 0.12 }, 39.2);
+      tl.to(["#exo-c1", "#exo-c2"], { opacity: 0.35, duration: 0.35, repeat: 5, yoyo: true, ease: "sine.inOut" }, 39.8);
+      tl.fromTo(["#exo-l1", "#exo-l2"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out", stagger: 0.1 }, 39.4);
+
+      // ===== S6 normal eyes 41.6 - 45.6 =====
+      tl.fromTo("#s-norm", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 41.6);
+      tl.fromTo("#norm-zoom", { scale: 1.3, transformOrigin: "549px 952px" }, { scale: 1.08, duration: 4.0, ease: "power1.inOut" }, 41.6);
+      gsap.set(["#norm-h", "#norm-c1", "#norm-c2", "#norm-l1", "#norm-l2"], { opacity: 0 });
+      gsap.set(["#norm-c1", "#norm-c2"], { transformOrigin: "50% 50%" });
+      tl.fromTo("#norm-h", { opacity: 1, attr: { x2: 290 } }, { opacity: 1, attr: { x2: 810 }, duration: 0.6, ease: "power2.out" }, 42.4);
+      tl.fromTo(["#norm-c1", "#norm-c2"], { opacity: 1, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.2)", stagger: 0.12 }, 42.7);
+      tl.fromTo(["#norm-l1", "#norm-l2"], { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out", stagger: 0.1 }, 42.9);
+
+      // ===== S7 profile wipe 45.4 - 50.8 =====
+      tl.fromTo("#s-wipe", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 45.4);
+      const wipe = { p: 0 };
+      const setWipe = () => {
+        const y = wipe.p * 1920;
+        document.getElementById("wipe-after").style.clipPath = `inset(0px 0px ${(1920 - y).toFixed(1)}px 0px)`;
+        document.getElementById("wipe-line").style.top = `${y.toFixed(1)}px`;
+        document.getElementById("wipe-a").style.top = `${(y - 58).toFixed(1)}px`;
+        document.getElementById("wipe-b").style.top = `${(y + 18).toFixed(1)}px`;
+        const show = wipe.p > 0.02 && wipe.p < 0.98 ? 1 : 0;
+        for (const id of ["wipe-line", "wipe-a", "wipe-b"]) document.getElementById(id).style.opacity = show;
+      };
+      setWipe();
+      tl.to(wipe, { p: 1, duration: 2.4, ease: "power1.inOut", onUpdate: setWipe }, 46.0);
+      tl.to(wipe, { p: 0.52, duration: 1.0, ease: "power2.inOut", onUpdate: setWipe }, 48.9);
+
+      // ===== S8 before / after 50.6 - 56.2 =====
+      tl.fromTo("#s-ba", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 50.6);
+      tl.fromTo("#ba-before", { scale: 1.0 }, { scale: 1.06, duration: 2.6, ease: "none" }, 50.6);
+      gsap.set("#ba-after", { opacity: 0 });
+      tl.set("#ba-after", { opacity: 1 }, 53.2);
+      tl.fromTo("#ba-after", { scale: 1.0 }, { scale: 1.06, duration: 2.8, ease: "none" }, 53.2);
+      tl.fromTo("#ba-flash", { opacity: 0 }, { opacity: 0.75, duration: 0.08 }, 53.15);
+      tl.to("#ba-flash", { opacity: 0, duration: 0.45, ease: "power2.out" }, 53.23);
+
+      // ===== S9 end card 55.9 - 60 =====
+      tl.fromTo("#s-end", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 55.9);
+      tl.fromTo("#end-logo", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.8, ease: "back.out(1.6)" }, 56.1);
+      tl.fromTo("#end-n1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 56.6);
+      tl.fromTo("#end-n2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 56.8);
+      tl.fromTo("#end-sweep", { x: 0 }, { x: 1900, duration: 1.2, ease: "power2.inOut" }, 57.4);
+
+      // ===== brand + AI tag =====
+      tl.fromTo("#brand", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, 0.6);
+      tl.to("#brand", { opacity: 0, duration: 0.4 }, 55.6);
+      tl.fromTo("#ai-tag", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.8);
+      tl.to("#ai-tag", { opacity: 0, duration: 0.3 }, 3.2);
+      tl.to("#ai-tag", { opacity: 1, duration: 0.4 }, 37.1);
+      tl.to("#ai-tag", { opacity: 0, duration: 0.3 }, 55.6);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+    <script type="module" src="assets/js/skull-scene.js"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <template id="captions-template">
+      <style>
+        @font-face {
+          font-family: "AbarHigh";
+          src: url("assets/fonts/AbarHigh-Black.otf") /* copy the Abar font files into the project */ format("opentype");
+          font-weight: 900;
+        }
+        #captions-root {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+        }
+        /* one sticker pill per page on a fixed line; the pill hugs the typed text and grows from the centre,
+           so the words always sit in the middle of it (single-line pages: nothing ever re-wraps) */
+        #cap-line {
+          position: absolute;
+          left: 30px;
+          right: 30px;
+          top: 1268px;
+          height: 150px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        #cap-pill {
+          position: relative;
+          display: block;
+          min-width: 120px;
+          text-align: center;
+          padding: 18px 40px 10px;
+          background: #fffbf1;
+          border: 6px solid #16140f;
+          border-radius: 30px;
+          box-shadow: 9px 11px 0 #16140f;
+          font-family: "AbarHigh", sans-serif;
+          font-weight: 900;
+          font-size: 70px;
+          line-height: 1.25;
+          color: #16140f;
+          direction: rtl;
+          white-space: nowrap;
+          opacity: 0;
+        }
+        #cap-pill .hl {
+          background: linear-gradient(transparent 50%, #c8f53a 50%, #c8f53a 82%, transparent 82%);
+        }
+        #cap-pill .hl2 {
+          color: #e8392a;
+        }
+        /* zero-width caret: never adds to the line width */
+        #cap-pill .caret {
+          display: inline-block;
+          position: relative;
+          width: 0;
+          height: 66px;
+          vertical-align: -10px;
+        }
+        #cap-pill .caret::after {
+          content: "";
+          position: absolute;
+          right: 7px;
+          top: 0;
+          width: 8px;
+          height: 66px;
+          background: #16140f;
+          border-radius: 4px;
+        }
+      </style>
+      <div id="captions-root" data-composition-id="captions" data-width="1080" data-height="1920" data-duration="10">
+        <div id="cap-line"><div id="cap-pill"></div></div>
+      </div>
+      <script>
+        (function () {
+          // Typed sticker captions (Abar Black pill, hard ink shadow). scripts/captions/build_captions.cjs fills PAGES,
+          // CTA (from then the line sits higher), BUMPS (the pill hops when pointed at) and the root duration.
+          const PAGES = /*PAGES*/[]/*END*/;
+          const END = +document.getElementById("captions-root").dataset.duration;
+          const pill = document.getElementById("cap-pill");
+          const len = (s) => [...s].length;
+          const cls = (h) => (h === 2 ? "hl2" : h === 1 ? "hl" : "");
+          const line = document.getElementById("cap-line");
+          // where the line sits: normally 1268 (right where his finger points for «زیرنویس می‌ذاره اینجا»);
+          // lifted for the closing call-to-action so the keyword card owns the bottom
+          const CTA = /*CTA*/1e9/*ENDCTA*/;
+          const topFor = (p) => (p.start >= CTA ? 1040 : 1268);
+          // the caption hops when he points at it: «زیرنویس می‌ذاره اینجا، نگاه کن اینجا رو ببین»
+          const BUMPS = /*BUMPS*/[]/*ENDBUMPS*/;
+          let shown = null, lastKey = "";
+          function mount(p, i) {
+            pill.innerHTML = "";
+            shown = p;
+            pill.dataset.i = i;
+            line.style.top = topFor(p) + "px";
+          }
+          function render(t) {
+            const i = PAGES.findIndex((pg) => t >= pg.start && t < pg.end);
+            const p = PAGES[i];
+            if (!p) { if (shown) { pill.innerHTML = ""; shown = null; lastKey = ""; } pill.style.opacity = 0; return; }
+            if (shown !== p) { mount(p, i); lastKey = ""; }
+            // how much of each word is typed
+            let html = "", done = true;
+            p.words.forEach((w, k) => {
+              const L = len(w.w);
+              const n = t < w.t ? 0 : Math.min(L, Math.ceil(((t - w.t) / Math.max(0.01, w.type)) * L));
+              if (n < L) done = false;
+              if (n > 0) html += (k ? " " : "") + `<span class="${cls(w.h)}">${[...w.w].slice(0, n).join("")}</span>`;
+            });
+            const blink = done ? (Math.floor(t / 0.4) % 2 === 0 ? 1 : 0) : 1;
+            // sticker pop in, quick drop out
+            const a = Math.min(1, (t - p.start) / 0.14), b = Math.min(1, (p.end - t) / 0.08);
+            const k = Math.max(0, Math.min(a, b));
+            const key = html + blink + k.toFixed(2) + (t.toFixed(2) * (BUMPS.some((bt) => t >= bt && t < bt + 0.3) ? 1 : 0));
+            if (key === lastKey) return;
+            lastKey = key;
+            pill.innerHTML = html + `<i class="caret" style="opacity:${blink}"></i>`;
+            const s = a < 1 ? 0.82 + 0.18 * (1 - Math.pow(1 - a, 3)) * (1 + 0.12 * Math.sin(a * Math.PI)) : 1;
+            const rot = i % 2 ? 1.6 : -1.6;
+            let bump = 1;
+            for (const bt of BUMPS) if (t >= bt && t < bt + 0.3) bump = 1 + 0.14 * Math.sin(((t - bt) / 0.3) * Math.PI);
+            pill.style.opacity = k;
+            pill.style.transform = `rotate(${rot}deg) scale(${(s * bump * (0.9 + 0.1 * b)).toFixed(3)})`;
+          }
+          const tl = gsap.timeline({ paused: true });
+          const clock = { t: 0 };
+          tl.to(clock, { t: END, duration: END, ease: "none", onUpdate: () => render(clock.t) }, 0);
+          render(0);
+          window.__timelines["captions"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

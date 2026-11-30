@@ -1,0 +1,18 @@
+{
+  "name": "studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.80.0",
+    "hyperframes": "^0.10.2",
+    "onnxruntime-node": "^1.21.1",
+    "three": "^0.187.0"
+  }
+}

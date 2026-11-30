@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "historyId": "fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "bc7ff2e743d8c95e30ff5c0cc87ad41e44151942473924011cdad94a9a5e35fe",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/bc/bc7ff2e743d8c95e30ff5c0cc87ad41e44151942473924011cdad94a9a5e35fe"
+    },
+    "meta.json": {
+      "hash": "127320c3c2c7ec1a6310fcf1b3e7ee20f50a0e94a4196a5350d90df2ec8b5967",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/12/127320c3c2c7ec1a6310fcf1b3e7ee20f50a0e94a4196a5350d90df2ec8b5967"
+    },
+    "package.json": {
+      "hash": "1d0330d5eebfa33440f5b44d2fdd92ba43cbc39731bed063168ad3d44f32554a",
+      "content": "/root/.cache/hyperframes/history/fb8e4ed5-a87f-433c-b3a1-9ebb8fc574b6/blobs/1d/1d0330d5eebfa33440f5b44d2fdd92ba43cbc39731bed063168ad3d44f32554a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8c989403-e3e6-4f1c-9894-79b14c2f7f34",
+      "completedAt": 1796041991576,
+      "output": "/home/user/studio/test-render/renders/test-render_2026-11-30_12-32-55.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

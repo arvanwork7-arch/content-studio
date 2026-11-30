@@ -1,0 +1,1057 @@
+Showcase
+Features
+AI Video Tools
+Music Video Creation
+Pricing
+Sign in
+Claude Opus 5.5
+motion graphics, ranked.
+
+The most-liked motion design videos from Opus 5.5's launch week. Find one you love, press Use as prompt, and Revid rebuilds it for you with the same model.
+
+Browse the wall
+Make one from scratch
+Top 3
+Launch films
+All 64 videos
+8 styles + prompts
+What the data says
+3 ways to make one
+FAQ
+TOP OF THE WEEK
+The three everyone shared
+
+6.9M views between them in under a week.
+
+01
+The showreel that started it
+@stephanlivera
+16k
+1.7M views
+Use as prompt
+Watch · 0:15
+02
+One prompt, twelve hours: an illustrated AI timeline
+@donaldjewkes
+9.9k
+3.4M views
+Use as prompt
+Watch · 2:22
+03
+I make it loud: a chrome 3D showreel
+@shneural
+6.6k
+1.7M views
+Use as prompt
+Watch · 0:32
+01
+Pick a video
+
+64 motion graphics that crossed 100 likes on X during Opus 5.5's launch week, from launch films to showreels.
+
+02
+Press Use as prompt
+
+Create a free Revid account. The prompt opens ready to run, with the video set as the motion reference.
+
+03
+Generate your version
+
+Revid's motion director, running on Claude Opus 5.5, studies the reference frame by frame and builds yours: new script, same energy.
+
+NEW ON X · READ NOVEMBER 27, 2026
+Launch films in a brand's style
+
+In late November 2026 a new format took over: launch videos for products that do not exist, made by giving the model a brand's real launch videos as references. Claude Pelican 1 by @shneural passed 648k views in two days. “Wow, this is the first AI video I've ever seen that doesn't spiritually feel like AI slop.” (@FatManTerra, quoting it).
+
+These are fan-made films. None of them is an official ad, and the brands they borrow from did not make or approve them. The tools named on each card are what the creator says they used. If you make one in a brand's style that you do not own, post it as a spec or a parody, not as an ad.
+
+#1
+1:14
+Claude Pelican 1
+
+A launch film for a fake model that only draws SVG pelicans on bicycles. Desert dunes, a mosaic, a vintage sketch, a wall of art styles, the SVG code drawing itself, a logo card on deep blue. The post that started the wave.
+
+The creator says: “asked Opus Next (5.6/6) to make an Anthropic-style launch video for "Claude Pelican 1", a fake model that only generates SVG pelicans on bicycles. gave it their real launch videos as refs. it actually looks like an official ad lol”
+
+Our brief for a film like this
+Make a launch film like this
+@shneural
+Views:
+648k
+Likes:
+7.7k
+Opus Next (5.6/6), per the post
+#2
+0:10
+App launch grid
+
+Ten seconds, square: a grid of app screens that animate in turn (a lock screen, a weather alert, a file vault, a site builder), each with a short bold headline. Posted as a reply to a studio's storyboard for a real launch video.
+
+The creator says: “Claude motion design btw”
+
+Our brief for a film like this
+Make a launch film like this
+@ZAKEditing
+Views:
+35k
+Likes:
+730
+Claude, per the post
+#3
+0:51
+What Is Your Story? (a Fable 5.5 launch film)
+
+A launch film told as a myth: a pen draws one line, then engraved moons, a golden sun, an ouroboros, a silicon wafer, an astrolabe and a star field, one short line of text per scene, ending on the model name and the logo on cream paper.
+
+The creator says: “What is Your Story? A Claude Fable 5.5 Launch Video. Created Using Claude Opus 5.6”
+
+Our brief for a film like this
+Make a launch film like this
+@JaydenDavisNC
+Views:
+27k
+Likes:
+524
+Claude Opus 5.6, per the post
+How to make a launch film in a brand's style
+01
+Pick the brand whose launch films you like
+
+Find one or two of its real launch videos on YouTube. They are the reference: the pacing, the type, the colours and how each scene hands over to the next.
+
+02
+Write a product, real or made up
+
+Name it and give it one clear promise. The best films on X had one odd, specific idea, like a model that only draws pelicans on bicycles.
+
+03
+Paste both into the motion graphics generator
+
+Put the YouTube link in the prompt with your brief. Revid's motion director studies the reference frame by frame, then writes, animates and renders your film.
+
+The button opens the generator with a launch film brief ready to fill in. Swap the [brackets] for your product and the reference link.
+
+Make your own launch film
+THE WALL
+Every video, ranked by likes
+
+Previews play as you browse. Open any video to watch it with sound, or press Use as prompt to make your own version.
+
+All64
+Launch films17
+Product demos13
+Showreels10
+Ads & edits11
+Explainers9
+Tutorials4
+Sort
+Most liked
+Most viewed
+Newest
+#1
+0:15
+Use as prompt
+The showreel that started it
+@stephanlivera
+Likes:
+16k
+Views:
+1.7M
+Claude Opus 5.5
+#2
+2:22
+Use as prompt
+One prompt, twelve hours: an illustrated AI timeline
+@donaldjewkes
+Likes:
+9.9k
+Views:
+3.4M
+Claude Opus 5.5
+#3
+0:32
+Use as prompt
+I make it loud: a chrome 3D showreel
+@shneural
+Likes:
+6.6k
+Views:
+1.7M
+Claude Opus 5.5
+#4
+0:11
+Use as prompt
+How the one-prompt videos are really made
+@rexan_wong
+Likes:
+6.2k
+Views:
+551k
+Claude Opus 5.5
+#5
+0:15
+Use as prompt
+Every frame: a 15-second résumé reel
+@ajith_io
+Likes:
+3.8k
+Views:
+546k
+Claude Opus 5.5
+#6
+0:26
+Use as prompt
+muda: an inference startup launch in a minute
+@deedydas
+Likes:
+3.2k
+Views:
+339k
+Claude Opus 5.5
+#7
+5:32
+Use as prompt
+French theory, from an 80M-view thread to a film
+@brivael
+Likes:
+2.1k
+Views:
+637k
+Claude Opus 5.5
+#8
+0:29
+Use as prompt
+Develop: a photo print app launch
+@twoclipping
+Likes:
+1.9k
+Views:
+106k
+Claude Opus 5.5
+#9
+1:13
+Use as prompt
+A nature reserve brand kit
+@higgsfield_ai
+Likes:
+1.8k
+Views:
+393k
+Higgsfield + Opus 5.5
+#10
+0:28
+Use as prompt
+A robot head music visualizer
+@kaolti
+Likes:
+1.7k
+Views:
+91k
+Opus 5.5 + Blender
+#11
+0:15
+Use as prompt
+I make things move: animation principles
+@himanshutwtxs
+Likes:
+1.4k
+Views:
+271k
+Claude Opus 5.5
+#12
+2:45
+Use as prompt
+A Gamma product video, step by step
+@Heykazitarek
+Likes:
+1.4k
+Views:
+1.1M
+Pexo
+#13
+0:30
+Use as prompt
+ClimbX: an X growth copilot launch
+@DanielSmidstrup
+Likes:
+1k
+Views:
+84k
+Claude Opus 5.5
+#14
+0:15
+Use as prompt
+Timing: a dark, precise reel
+@darel023
+Likes:
+932
+Views:
+66k
+Claude Opus 5.5
+#15
+0:18
+Use as prompt
+Meet Peggy: an app launch made in 20 minutes
+@likithareddy
+Likes:
+864
+Views:
+46k
+Claude Opus 5.5
+#16
+0:30
+Use as prompt
+XFastest: learn what moves views
+@shownotover
+Likes:
+863
+Views:
+91k
+Claude Opus 5.5
+#17
+0:15
+Use as prompt
+SPAM: a synthwave photo app promo
+@trymirage
+Likes:
+847
+Views:
+49k
+Opus 5.5 + Tesseract
+#18
+0:15
+Use as prompt
+SuperX: a one-shot launch reel
+@robj3d3
+Likes:
+723
+Views:
+111k
+Claude Opus 5.5
+#19
+0:33
+Use as prompt
+tessel: a calendar launch written in code
+@LexnLin
+Likes:
+718
+Views:
+33k
+Claude Code + Opus 5.5
+#20
+23:00
+Use as prompt
+Five business use cases, full tutorial
+@moritzkremb
+Likes:
+715
+Views:
+39k
+Claude Opus 5.5
+#21
+0:15
+Use as prompt
+Post Bridge: create once, post everywhere
+@jackfriks
+Likes:
+704
+Views:
+44k
+#22
+0:15
+Use as prompt
+Motion design in Bauhaus shapes
+@condzxyz
+Likes:
+651
+Views:
+97k
+Claude Opus 5.5
+#23
+0:40
+Use as prompt
+DistilBook: from PDF to explainer
+@ajith_io
+Likes:
+625
+Views:
+100k
+Claude Opus 5.5
+#24
+0:15
+Use as prompt
+A hot orange motion reel
+@leonabboud
+Likes:
+616
+Views:
+77k
+Claude Opus 5.5
+#25
+2:37
+Use as prompt
+A cinematic essay in motion type
+@minchoi
+Likes:
+555
+Views:
+51k
+Claude Opus 5.5
+#26
+0:50
+Use as prompt
+CodePilot: a desktop AI agent promo
+@op7418
+Likes:
+487
+Views:
+139k
+Claude Opus 5.5
+#27
+0:46
+Use as prompt
+An AI workspace launch from one prompt
+@moritzkremb
+Likes:
+406
+Views:
+89k
+Claude Opus 5.5
+#28
+0:15
+Use as prompt
+SuperX: make every post move
+@robj3d3
+Likes:
+400
+Views:
+27k
+Claude Sonnet 5.5 + SuperX
+#29
+0:39
+Use as prompt
+TixFox: a pixel-art fox sells 39-cent tickets
+@achxvi
+Likes:
+382
+Views:
+22k
+#30
+0:15
+Use as prompt
+A reel in fifteen seconds
+@cherry_mx_reds
+Likes:
+381
+Views:
+38k
+Claude Opus 5.5
+#31
+0:15
+Use as prompt
+HabitKit: a vertical app update
+@SebastianRoehl
+Likes:
+373
+Views:
+37k
+Claude Opus 5.5
+#32
+0:35
+Use as prompt
+AI Superpowers: a newsletter explainer
+@alex_prompter
+Likes:
+371
+Views:
+40k
+Claude Opus 5.5
+#33
+0:15
+Use as prompt
+El Gato Prime: kinetic typography
+@higgsfield_ai
+Likes:
+319
+Views:
+51k
+Higgsfield + Opus 5.5
+#34
+0:46
+Use as prompt
+From a cave to a cyber city
+@trymirage
+Likes:
+312
+Views:
+58k
+Tesseract
+#35
+0:21
+Use as prompt
+TypingMind: a low-poly logo reveal
+@tdinh_me
+Likes:
+307
+Views:
+22k
+Claude Opus 5.5
+#36
+1:03
+Use as prompt
+PuppyDog: a product video tool launch
+@fahadaziz
+Likes:
+280
+Views:
+151k
+PuppyDog
+#37
+0:20
+Use as prompt
+Baguette Pro: a bakery launch in the Apple style
+@RaphaelAubryy
+Likes:
+245
+Views:
+16k
+Claude Opus 5.5
+#38
+0:37
+Use as prompt
+A talking head with motion cutaways
+@orenmeetsworld
+Likes:
+242
+Views:
+49k
+Tesseract + GPT-6 Astra
+#39
+0:36
+Use as prompt
+A branding agency showreel
+@jacksonfall
+Likes:
+228
+Views:
+17k
+Claude Opus 5.5
+#40
+0:41
+Use as prompt
+Cardio Q50: an ECG monitor product film
+@QwolfAi
+Likes:
+223
+Views:
+14k
+Pexo
+#41
+1:13
+Use as prompt
+A creator explainer with kinetic captions
+@VibeMarketer_
+Likes:
+214
+Views:
+15k
+Tesseract
+#42
+0:22
+Use as prompt
+Build your own editor, retro edition
+@trymirage
+Likes:
+213
+Views:
+23k
+Tesseract + GPT-6 Astra
+#43
+0:20
+Use as prompt
+MakerMap: one shape, one story
+@verbove
+Likes:
+210
+Views:
+16k
+Claude Opus 5.5
+#44
+0:05
+Use as prompt
+How many apps did you check today?
+@dhruvalgolakiya
+Likes:
+185
+Views:
+47k
+Claude Opus 5.5
+#45
+0:15
+Use as prompt
+A Captions app promo cut
+@itsolelehmann
+Likes:
+177
+Views:
+28k
+Tesseract
+#46
+0:30
+Use as prompt
+A neon glass SaaS promo
+@CholeSyntax
+Likes:
+175
+Views:
+19k
+Pexo
+#47
+0:15
+Use as prompt
+FounderStack: pay once, not monthly
+@SimonHoiberg
+Likes:
+175
+Views:
+29k
+Claude Opus 5.5
+#48
+0:10
+Use as prompt
+A lip gloss beauty ad
+@Aiwithmaha
+Likes:
+163
+Views:
+11k
+Seedance 2.0
+#49
+0:15
+Use as prompt
+AjustaCV Pro: pricing in motion
+@thayto_dev
+Likes:
+163
+Views:
+7.4k
+Hyperframes
+#50
+1:09
+Use as prompt
+An AI support agent explainer
+@aizal_mp4
+Likes:
+159
+Views:
+7.9k
+#51
+0:30
+Use as prompt
+A body scrub UGC ad
+@saniaspeaks_
+Likes:
+149
+Views:
+15k
+Seedance 2.5
+#52
+0:40
+Use as prompt
+DistilBook: the water cycle, hand drawn
+@itisRazak
+Likes:
+148
+Views:
+38k
+Claude Opus 5.5
+#53
+0:42
+Use as prompt
+A creator payouts app with a clay mascot
+@achxvi
+Likes:
+146
+Views:
+50k
+#54
+1:05
+Use as prompt
+A cinematic burger commercial
+@MonetizationDon
+Likes:
+141
+Views:
+742
+#55
+0:29
+Use as prompt
+Roof inspection explainer with 3D cutaways
+@everestchris6
+Likes:
+140
+Views:
+26k
+Claude Opus 5.5
+#56
+0:15
+Use as prompt
+Uneed: launch, get seen, grow
+@T_Zahil
+Likes:
+133
+Views:
+9.7k
+Claude Code
+#57
+1:23
+Use as prompt
+Muse: an assistant launch, remade
+@trymirage
+Likes:
+127
+Views:
+17k
+Tesseract + GPT-6 Astra
+#58
+0:11
+Use as prompt
+Habitify: a UI micro-animation
+@thednyx
+Likes:
+125
+Views:
+2.4k
+#59
+0:28
+Use as prompt
+A pumpkin's tour of light and space
+@leo_xiaolei
+Likes:
+120
+Views:
+19k
+Claude Opus 5.5
+#60
+0:30
+Use as prompt
+mdfor.dev: markdown, but fast
+@HO_BA
+Likes:
+113
+Views:
+10k
+Claude Opus 5.5
+#61
+0:20
+Use as prompt
+SuperX MCP: 60 replies, 25 kept
+@robj3d3
+Likes:
+111
+Views:
+12k
+Opus 5.5 + SuperX
+#62
+0:54
+Use as prompt
+Weird Cats: a pixel-art site launch
+@nett0eth
+Likes:
+102
+Views:
+5k
+Opus 5.5 + Tesseract
+#63
+0:11
+Use as prompt
+Speed ramps and masks, done by an agent
+@abxxai
+Likes:
+101
+Views:
+21k
+Tesseract
+#64
+0:30
+Use as prompt
+Ultramock: a launch made inside the app
+@joshmillgate
+Likes:
+100
+Views:
+10k
+Ultramock
+STYLES AND PROMPTS
+8 Claude motion graphics styles, with the prompt for each
+
+The looks that came back again and again on the wall, each with a real example, its palette and pacing measured from the video, and a prompt you can copy. Replace the words in brackets, paste it into Claude, or press Use this prompt to run it in Revid with Claude Opus 5.5.
+
+01
+Watch the example
+The 15-second showreel
+
+The breakout format of launch week: a dark ground, one hot accent, a hard cut every second or two.
+
+15 s
+5.3 cuts per 10 s
+dark background
+16k likes for @stephanlivera
+Make a dynamic 15-second motion graphics showreel, like it's your showreel for a résumé. Near-black background, white plus one hot accent colour, hard cuts every 1 to 2 seconds, kinetic type, shapes that morph into each other. Open on the most striking frame, no logo intro. End on a title card that says [your name or brand]. Music only, no voiceover.
+Copy prompt
+Use this prompt
+02
+Watch the example
+The startup launch film
+
+Light, calm and clear: one problem, three features as animated UI cards, the logo last.
+
+26 s
+0.8 cuts per 10 s
+light background
+3.2k likes for @deedydas
+Make a 30-second launch film for [product], [one-line description]. Light background, clean sans-serif type, calm medium pacing. Scene 1: the problem in one line. Scenes 2 to 4: three features, each shown as an animated interface card with a short headline. Last scene: the logo, the tagline [tagline] and [website]. Music only.
+Copy prompt
+Use this prompt
+03
+Watch the example
+The keynote product reveal
+
+White space, big words one at a time, slow pushes on the product and not a single hard cut.
+
+20 s
+no hard cuts
+light background
+245 likes for @RaphaelAubryy
+Make a 20-second product reveal for [product] in the style of a keynote film. White background, big bold headlines one word at a time, slow camera pushes on the product, generous empty space, no hard cuts: each line fades into the next. End on "[product name]. [one-line promise]." Music only.
+Copy prompt
+Use this prompt
+04
+Watch the example
+Kinetic typography
+
+No pictures at all: the words are the visuals, landing on the beat on a dark ground.
+
+157 s
+2 cuts per 10 s
+dark background
+555 likes for @minchoi
+Turn this text into a kinetic typography video: [paste a short paragraph or a quote]. Dark background, words animate in on the beat, key words scale up in one accent colour, lines slide and mask into each other, no images. About 45 seconds, music only.
+Copy prompt
+Use this prompt
+05
+Watch the example
+Geometric Bauhaus shapes
+
+Circles, squares and lines in primary colours that assemble, snap to a grid and spell a word.
+
+15 s
+3.3 cuts per 10 s
+dark background
+651 likes for @condzxyz
+Make a 15-second motion design piece in a Bauhaus style: circles, half circles, squares and lines in primary blue, red and yellow on a dark background. The shapes assemble, rotate and snap into a grid, then form the words [your word or brand]. Hard cuts on the beat. Music only.
+Copy prompt
+Use this prompt
+06
+Watch the example
+The 3D logo reveal
+
+One continuous shot: low-poly shards float in the dark and fly together into the logo.
+
+21 s
+no hard cuts
+dark background
+307 likes for @tdinh_me
+Make a 20-second logo reveal for [brand]. Dark background, low-poly 3D shards float in space, then fly together into the logo ([describe the logo]). A light sweep crosses it and the tagline [tagline] fades in below. One continuous shot, no cuts. Music only.
+Copy prompt
+Use this prompt
+07
+Watch the example
+The illustrated explainer
+
+Warm paper tones and drawings that draw themselves, one idea per scene, told by a voice.
+
+142 s
+5.8 cuts per 10 s
+light background
+9.9k likes for @donaldjewkes
+Make a 60-second illustrated explainer about [topic]. Warm paper background, hand-drawn illustrations that draw themselves on screen, a timeline that moves from left to right, labels in a friendly serif, one idea per scene. A voiceover explains each step in plain words.
+Copy prompt
+Use this prompt
+08
+Watch the example
+The UI product demo
+
+The app rebuilt as clean animated UI: a cursor clicks through, each screen zooms where it matters.
+
+30 s
+0.3 cuts per 10 s
+light background
+863 likes for @shownotover
+Make a 30-second product demo of [app]. Rebuild its interface as clean animated UI: a cursor clicks through [step 1], [step 2] and [step 3], and each screen zooms into the part that matters while a short headline explains it. Light background, soft shadows, one brand colour ([colour]). End on the app name and [website]. Music only.
+Copy prompt
+Use this prompt
+WHAT THE TOP 64 HAVE IN COMMON
+The patterns behind the likes
+
+Top formats: launch films (17), product demos (13), ads & edits (11). Here is what the winners did the same way.
+
+59%
+open on the finished result
+
+No logo intro, no setup. The first frame is already the payoff, so the scroll stops.
+
+77%
+cut fast
+
+Fast, medium-fast or rapid-cut pacing. Slow builds were the exception, even in launch films.
+
+29s
+median length
+
+24 of them run 20 seconds or less. The 15-second showreel was the breakout format.
+
+43
+made with Claude
+
+The rest came from agent editors and video tools such as Tesseract, Pexo and Seedance.
+
+THE STUDY
+We measured every frame of 63 of them
+
+Cuts, shot length, motion, colour, sound and the first two seconds of each video, measured by software rather than judged by eye. Here is what Claude motion graphics look like, and what the most-liked ones did differently.
+
+Top 10 vs the rest
+The ten most-liked cut twice as often and move twice as much
+Top 10 by likes
+The other 53
+Hard cuts per 10 seconds
+2.2
+1.0
+Average shot length
+3.6 s
+6.0 s
+Motion on screen (0 to 100)
+4.9
+2.2
+Colour-rich videos
+50%
+26%
+
+Medians. With ten videos, no single gap here passes a significance test: read it as a direction, not a rule.
+
+The format that won
+Showreels: 16% of the videos, 42% of the likes
+Share of the videos
+16%
+Share of all likes
+42%
+
+The 10 showreels run 15 seconds (median) against 30 for everything else, and cut 4 times per 10 seconds against 0.9. Both gaps hold up statistically.
+
+Dark vs light
+Dark backgrounds cut almost three times as often
+2.0
+0.7
+Dark (32 videos)
+Light (31 videos)
+
+Hard cuts per 10 seconds, median. Dark videos also carry 2.0x the colour: on a black ground, Claude reaches for neon accents and fast edits; on white, for calm fades and type.
+
+Colour
+White, near-black and one accent
+Share of all frames, by colour
+white 43%
+black 37%
+grey 13%
+orange 5%
+blue 3%
+
+25 neutral + one accent, 19 near monochrome, 19 colour-rich. The typical Claude motion graphic is a neutral canvas with a single colour doing the talking.
+
+Signature accent colour, number of videos
+Blue
+16
+Orange
+11
+Red
+10
+Green
+8
+Monochrome
+8
+Yellow
+5
+Purple
+5
+
+Each bar is painted with the accent of the most-liked video in that colour family.
+
+52%
+run 30 seconds or less
+
+Median length 29 s.
+
+78%
+are 16:9
+
+Wide, for X and YouTube. Few are vertical.
+
+71%
+have music, no voice
+
+25% carry a voiceover.
+
+59%
+open on words
+
+Text is on screen within 2 seconds.
+
+3.9 s
+to the first hard cut
+
+21% fade in from black.
+
+-14.2
+LUFS loudness
+
+The level Spotify and YouTube play music at.
+
+Method: hard cuts with ffmpeg scene detection at 30 fps, colour by k-means on frames every half second, motion as the frame-to-frame pixel change, loudness to EBU R128, voice with an on-device speech model; openings checked by eye. Likes as of September 28, 2026. Every video already had 100+ likes and account size is not controlled for, so this compares hits with bigger hits.
+
+HOW TO MAKE ONE
+3 ways to make motion graphics with Claude
+
+Claude does not draw video frames: it writes the animation as code, and something has to turn that code into a video. Where that happens is the real choice.
+
+	Claude chat	Claude Code + Remotion	Revid
+What you give it	A prompt. Claude writes the animation as an HTML or React artifact.	A prompt. Claude writes a Remotion project (React code) and fixes it with you.	A prompt, or a video from this page to use as the motion reference.
+What you get	An animation that plays in the chat. There is no video file: you screen-record it.	An MP4 rendered on your computer.	An MP4 rendered in the cloud, then edited in the browser.
+Setup	None	Node.js, a code editor, Claude Code and Remotion	None, a free account
+Voice, music, captions	Not included	You add music and voice in code	Optional voiceover, music and captions
+Best for	Quick tests, loops and ideas	Developers who want full control	A finished video in one step
+QUESTIONS
+Claude motion graphics, answered
+Can Claude Opus 5.5 make motion graphics?
+What prompt did people use for these videos?
+How do I recreate one of these videos?
+Do I need After Effects or to write code?
+What are the best prompts for Claude motion graphics?
+Are there Claude motion graphics templates?
+Can Claude make an MP4 video?
+How long should a Claude motion graphics video be?
+Which colours and styles work best for Claude motion graphics?
+Can Claude make a launch video in a brand's style?
+How were these videos chosen?
+Who owns these videos?
+Your turn.
+
+Start from any video on the wall, or describe your own. The same model that made these directs yours.
+
+Pick a video
+Start from a blank prompt
+
+Every video belongs to its creator and links to the original post on X. Likes and views as of September 28, 2026. Revid is not affiliated with Anthropic. To have a video removed, email hello@revid.ai.
+
+MEDIA:

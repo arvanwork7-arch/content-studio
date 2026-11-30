@@ -1,0 +1,21 @@
+/* Sticker kit — the pop/sticker look used for overlays, stamps and B-roll cards (fire-your-editor reel).
+   Palette: ink #16140f · paper #fffbf1 · lime #c8f53a · red #e8392a. Abar Black for all text.
+   Remember: measure text centring in every box (scripts/project/measure_text_center.cjs). */
+.stk {
+  position: absolute; display: flex; align-items: center; justify-content: center; gap: 14px;
+  padding: 4px 30px 0;              /* Abar sits high: a little more room on top than below; then measure */
+  border: 6px solid #16140f; border-radius: 26px; box-shadow: 8px 10px 0 #16140f;
+  font-family: "AbarHigh", sans-serif; font-weight: 900; white-space: nowrap; direction: rtl; opacity: 0;
+}
+.stk.lime  { background: #c8f53a; color: #16140f; }
+.stk.paper { background: #fffbf1; color: #16140f; }
+.stk.ink   { background: #16140f; color: #fffbf1; box-shadow: 8px 10px 0 #c8f53a; }
+.stk .red  { color: #e8392a; }
+/* stamp (e.g. «اخراج!»): slam with fromTo scale 2.6→1, rotation 8→-12, power4.in 0.16 s, then shake the card */
+.stamp {
+  position: absolute; display: flex; align-items: center; justify-content: center;
+  border: 9px solid #e8392a; border-radius: 22px; color: #e8392a; background: rgba(255, 251, 241, 0.2);
+  font-family: "AbarHigh", sans-serif; font-weight: 900; opacity: 0;
+}
+/* dotted backdrop used by B-roll panels */
+.dots-lime { position: absolute; inset: -40px; background: #c8f53a; background-image: radial-gradient(circle, rgba(22, 20, 15, 0.2) 3.2px, transparent 3.8px); background-size: 34px 34px; }

@@ -1,0 +1,8 @@
+{
+  "_comment": "Copy to config.local.json and edit for this machine. Every field is optional; env vars override.",
+  "ffmpeg": "C:/path/to/ffmpeg.exe",
+  "ffprobe": "C:/path/to/ffprobe.exe",
+  "models": "C:/Users/you/.persian-video-studio/models",
+  "nodeModules": "C:/Users/you/.persian-video-studio/node_modules",
+  "whisperPython": "C:/Users/you/.persian-video-studio/whisper-venv/Scripts/python.exe"
+}

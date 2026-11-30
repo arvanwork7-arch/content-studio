@@ -1,0 +1,568 @@
+50% OFF
+Black Friday sale is on: Save 50% on Pro.
+00
+:
+19
+:
+09
+:
+38
+Explore plans
+Skillry
+Skills
+Categories
+AI videos
+Resources
+Pricing
+What do you want to create?
+Sign In
+Star on GitHub
+16.9K
+16855 stars on GitHub
+Viral Opus 5.5 videos, with their prompts
+
+Every video people made with Claude Opus 5.5, with the exact prompt the creator used and a live remake you can compare side by side.
+
+Browse 418 videos
+Explore Skills
+Prompts free to copy
+Original and remake side by side
+Browse 418 Opus 5.5 videos
+All
+418
+Motion graphics
+229
+Explainers
+68
+3D scenes
+56
+Games
+65
+Compare
+Motion graphics
+0:30
+<direction> Build a 30-second looping motion design showreel that introduces CLAUDE, a motion designer. Concept, in one line: one pencil line gets promoted three times (graphite on paper, wire on a blueprint, light on black) and never leaves the screen. Every shot is made out of the previous one: shapes, type and colour transform into the next scene. No cuts, no fades. Typeface: Geist only. Weight 900 for big words, 600 to 800 for small labels (24 to 28 px, tracked 0.14 to 0.3 em). Palette: paper cream #EDE6D5, blueprint blue #1B3ED2, hologram cyan #45F0DD, plus black #07080A, graphite #1616…
+@heyiamnick
+Canvas
+3D scenes
+0:26
+Build the Golden Gate Bridge in a single HTML file using Three.js. Include rolling fog, water effects, and traffic moving on the deck.
+@MondemSuraj
+Three.js
+GLSL
+Explainers
+0:20
+Build me a camera lens in interactive 3D, in one HTML file with Three.js. Make it look real: a big black pro zoom lens with its glass front, the rubber focus and zoom rings, the red stripe and the white numbers, and inside it the parts you never get to see. The stack of glass elements in their groups, the aperture blades that open and close, the focus motor, the image stabilizer, the zoom cams, and the gold contacts on the mount. Cut it open down the side so I can see the glass inside, with light passing through it as colored beams that bend and meet on the camera sensor behind it. The apertu…
+@aichrislee
+Three.js
+GLSL
+SVG
+Explainers
+0:23
+an interactive 3D turbofan you can take apart in the browser, built with Three.js. suck, squeeze, bang, blow, every stage labelled: > the fan pulls in a huge mass of air. most of it bypasses the core and makes most of the thrust > compressor stages squeeze the air about 40 times, heating it > fuel burns hotter than the turbine metal's melting point > the blades survive on cooling air and heat-resistant coatings > two shafts, one inside the other, spinning at different speeds then it explodes into every stage.
+@0xSpikez
+Three.js
+GLSL
+SVG
+Explainers
+1:46
+Build an interactive explainer on how QR codes hold and repair a message. Render fully in the browser using Three.js. Include treatment for visuals and sound design.
+@eyadnour
+Three.js
+Canvas
+Web Audio
+Explainers
+0:16
+Build me a human heart in interactive 3D, in one HTML file with Three.js. Make it look real: the deep red muscle with the red arteries and blue veins on top, and inside it the parts you never get to see. The four chambers, the four valves, the aorta and the pulmonary artery, the veins bringing blood back, and the wiring that sets the beat. The heart beats about once a second, the valves open and close in time, and the blood flows through it, blue going in and red going out. I can drag to orbit around it and scroll to zoom. Add an Explode button. When I press it, every part slides apart with…
+@aichrislee
+Three.js
+Canvas
+Web Audio
+3D scenes
+0:16
+Build me a mechanical watch in interactive 3D, in one HTML file with Three.js. Make it look real: the gold case and the glass on top, the dial and the hands, and behind it the movement you never get to see. The mainspring in its barrel, the gear train, the balance wheel swinging back and forth with its hairspring breathing, the escape wheel and the pallet fork ticking, and the red jewels the gears turn on. The balance wheel swings, the gears turn, and the second hand ticks. I can drag to orbit around it and scroll to zoom. Add an Explode button. When I press it, every part slides apart in la…
+@aichrislee
+Three.js
+Canvas
+Web Audio
+3D scenes
+0:51
+Build a fully working 1857 Napoleon load field cannon in 3D using procedural Three.js WebGPU and TSL shaders. No Blender, no 3D assets, no textures. Include technical drawings as live orthographic renders showing elevation, pressure, trajectory, and firing changes in real time.
+@thebuggeddev
+Three.js
+GLSL
+Canvas
+Motion graphics
+1:21
+Show me the next 30 years. One shot, no cuts. Five stops: 2026, Earth at night under a cloud of satellites; 2032, a ring around the planet with space elevators; 2040, a base on the Moon; 2048, cities on Mars; 2056, a swarm of mirrors circling the Sun. Continuous camera flight from Earth out to Mars, then back past Earth to the Sun. Every frame rendered by code from real planet maps.
+@theSethian
+Three.js
+GLSL
+Games
+0:38
+Build "Jelly Dice": a single self-contained HTML file (all JS/CSS inline, no build step) with translucent gummy-candy dice that behave like real soft bodies. Render with raw WebGPU (WGSL shaders, no three.js). If WebGPU is unavailable, show a clean fallback card that
+@SpacyApps
+Three.js
+GLSL
+Canvas
+3D scenes
+0:25
+またもOpus5.5とHyperFramesで『架空のゲームの電源着けた時に出るゲームハードロゴ』も作って見た。 3Dモーショングラフィックがこんなに手軽に触れられるのは新鮮かも👀
+@arumii_movie
+Three.js
+GLSL
+3D scenes
+0:15
+Opus5.5と最近流行りのHyperFramesで、 CMの最後に出てそうな架空の企業ロゴ作ってみたけどこんなことが出来るんだね…！
+@arumii_movie
+Three.js
+Skillry
+
+More than videos. Skills for everything you make.
+
+Browse ready-made Skills for videos, slides, web pages and images. Install one and your agent does the rest.
+
+Browse all Skills
+Living-Halftone Canvas Film
+Motion graphics
+0:58
+Claude opus 5.5 made this whole motion graphic, score included It coded every frame (HyperFrames + GSAP), wrote the music in Python and synced the sound effects itself. The art in the "Creating" scene is real too: Claude graded those pieces in DaVinci Resolve earlier the same day. Details ⤵️
+@Dheepanratnam
+SVG
+GSAP
+Motion graphics
+0:39
+opus 5.5 + hyperframes is an unholy combo share SHIT with whoever needs
+@Soumymaheshwri
+CSS
+Motion graphics
+0:30
+良い笑 ・入れたプロンプト 「今日何曜日だっけ？BGM付きの30秒のかっこいいモーショングラフィックスで教えて（全力を出してください）」 ・生成時間：約11分（書き出し1分36秒込み） ・モデル：Opus 5.5 ・動画：HyperFrames（HTMLで動画を作るツール） ・BGM：Pythonでその場で合成（外部の音源なし）
+@tankazunori0914
+Canvas
+Motion graphics
+0:14
+No tiene sentido que esto haya salido con un solo prompt con Opus 5.5 e Hyperframes
+@leandroriviello
+SVG
+GSAP
+Explainers
+0:57
+哈哈, 别再急着买API, 用 CLIProxyAPI 盘活你的 AI 订阅这篇文章的视频版宣传片来了 全程使用 Opus 5.5 + remotion 制作 感觉还不错的 , 把流程环节都给讲清楚了
+@0xlangeai
+SVG
+Motion graphics
+0:20
+I hate LinkedIn so much that I had Opus 5.5 + remotion make a launch video about it. I am building on @X, NOT LarpedIn (officially)
+@MaxHirsch13
+SVG
+GSAP
+Explainers
+0:45
+Opus 5.5 + Remotion 🤓
+@xamfonos_
+SVG
+Motion graphics
+0:25
+Claude Opus 5.5 🤝 Remotion = 🔥 all of Nafa's marketing runs through Claude now. we gave it our taste. one person one repo
+@SaadPastaDev
+SVG
+GSAP
+CSS
+Motion graphics
+0:57
+I asked Claude Opus 5.5 to make a launch @remotion video for TopSlash. No video editor, only code. This is what it made 🤯 If you have a SaaS or an app, you can list it today and take Rank #1. Follow @TopSlash_app for the deals 👉 https://topslash.app
+@EnvolDev
+Canvas
+SVG
+GSAP
+Motion graphics
+0:56
+Cardilife 1.3 をリリースしました。 あわせて紹介動画を作りました（56秒）。 動画は Claude Code（Opus 5.5 と Fable 5.1）と作りました。編集ソフトは使っていません。 技術構成 ・Remotion 4（React 19 / TypeScript）：全体。1920×1080・30fps ・three.js（React Three Fiber / @remotion/three）：冒頭の 3D ・Python（標準ライブラリのみ）：音楽の合成 日本語版と英語版は、同じコードから props で切り替えて書き出しています。 https://apps.apple.com/jp/app/cardilife/id6802896176 #ClaudeCode #Remotion #threejs
+@DengenT
+Three.js
+SVG
+Motion graphics
+0:30
+This whole video is AI-generated. Claude Opus 5.5 wrote the code, the motion and even the music, all in Remotion. But I'll say it: Opus 5.5 feels a little nerfed. It used to one-shot these videos. This one took multiple prompts, and the first cut was weak until I pushed back. It's for Link in bio, which we just launched on Synclify.
+@apoorvjain25
+Canvas
+SVG
+GSAP
+Motion graphics
+0:40
+Are Motion Designers Cooked? Completely made through Opus 5.5 (Medium) + Remotion.
+@SmitJainEditor
+SVG
+GSAP
+3D scenes
+0:15
+Prompt: "Show me what's inside your mind. Your own artistic and unique style. 15 seconds. No words. Music." Claude Opus 5.5 · Remotion.
+@argbeknwn
+Three.js
+GLSL
+Canvas
+Motion graphics
+0:25
+Opus 5.5 is INSANE !!🫣 i just made a full product launch film for @Meituan_LongCat 2.5-preview… and i didn't open after effects once. not one keyframe by hand. just me chatting with opus 5.5 → it wrote the whole thing in remotion (react code → video). the halftone xerox look, the camera moves, the transitions… even the MUSIC. it literally synthesized the beat in python and synced every cut to it 🤯 and my favorite part: the cat's eyes 👀 they're the visual anchor of the whole film. they watch you type, blink on the beat, squint, glance at stuff… then land perfectly on the real longcat logo…
+@LeowenAI
+GLSL
+Canvas
+SVG
+Motion graphics
+0:24
+Opus 5.5 on Max effort (Sound On): "A 24-second AI In Public motion reel in Remotion at 1920×1080, 60fps. Use our blue # 3D40FE, white, navy, and ice palette with the AI In Public logo and sparkle. Keep it fast, premium, and smooth with motion blur, glow, camera hits, HUD details, seamless transitions, kinetic type, terminal UI, neural visuals, particles, and a cinematic logo finale. Generate all suspenseful music and sound effects in code and sync every hit perfectly. End with “AI IN PUBLIC, learning AI, out loud.” Every frame and sound should be written in code." full prompt on here: http:…
+@humzaakhalid
+Canvas
+Motion graphics
+0:28
+Opus 5.5 ve remotion ile scroll+ için bir tanıtım videosu hazirlattım. Bence çok iyi yaptı. @scroll_plus https://scroll.pics
+@xenit_v0
+GSAP
+CSS
+Motion graphics
+0:46
+Gave Claude Opus 5.5 one reference video. It came back with a full cinematic launch video. Built in code with Claude Code and Remotion. No editor. No timeline. Just a reference and a prompt. I'm still replaying it 🤯 @claudeai @AnthropicAI
+@Sonali_Sahu_09
+SVG
+GSAP
+CSS
+3D scenes
+0:40
+Opus5.5が作ってくれたよ！動画生成無し！AEなし！全部コード。Sunoの曲 → Claudeで歌詞を1文字ずつ自動タイミング合わせ → Remotion＋Three.jsで3D化🕊 鳩さん、鳩フェスのオープニング作ってみたよ！フォントがダサ可愛いでしょww　@hatolaborvol2
+@aijipusi75693
+Three.js
+GLSL
+Canvas
+Motion graphics
+0:43
+／ 通院メモリー iOS版リリースしました！ ＼ #個人開発 審査は通ってたのですが、動画制作に手間取ってました…😇 Opus5.5/Remotion/Gemini APIで作ったら爆速。笑 お子さんがいる方や家族の通院や服薬管理がしたい方、ぜひリプ先のリンクからインストールしてみてください🙌
+@seri_nonnon
+SVG
+GSAP
+Explainers
+0:52
+Opus 5.5×Gemini 3.8 Flash TTSやばい 新作SEOツール「コトサーチ」のリリース動画を、ほぼ自動で作ってくれた。 自分がやったのは「ツールへのログイン」と「承認」だけ。 個人的には、画面スクショまで自動で撮ってくれるところが一線を超えた感じ。 (もちろんナレーションも自然すぎてすごい..) 具体的な手順はこんな感じ👇 ① Claudeがブラウザでツールにログイン （ここだけ自分でやった） ② Claudeがアプリを触って、機能仕様書を作成 機能・料金・言っちゃダメな表現まで整理 ③ Claudeがツールの画面スクショを撮影 PC・スマホ・パーツ切り出しで38枚 ④ Claudeが絵コンテとナレーション原稿を作成 ⑤ ClaudeがRemotionで動画を実装 書き出した静止画を自分で見て、文字切れや重なりまで直してくる ⑥ Gemini 3.8 Flash TTSでナレーション音声を生成 声の設定も原稿の入力もClaudeが操作 ⑦ Claudeが音声を32フレーズに分解 話した瞬間に画面とテロップが出るよう自動で同期 ⑧ BGMはClaudeがコードで作曲 声の下では自動で音量を下げてくれる ⑨ 52秒の動画が完成 ということでSEOツール「コトサーチ」は10月4日に正式リリースです。 キーワードを入れるだけでSEO記事ができて…
+@tetsu_tetsu333
+SVG
+GSAP
+Motion graphics
+0:45
+Remotion Opus 5.5
+@0xRapzz
+Canvas
+SVG
+GSAP
+Motion graphics
+0:10
+@claudeai Opus 5.5 is sick. claude code's mascot >> 【作者补充制作说明】 @claudeai - Used Opus 5.5 with extra efforts - Heygen and Remotion as skill - Used Node, ffmpeg, python - Highly detailed prompt - 40 mins and some ☕️
+@rishit30g
+SVG
+Motion graphics
+0:34
+Opus 5.5 + Remotion
+@Alex_Leiro
+CSS
+Motion graphics
+0:15
+Claude CodeのOpus 5.5とRemotionで動画を作りました🎬 15秒の映像で、文字や実績の数字、売上グラフを動かしています。 構成と動きの指示を渡して、MP4に書き出しました💡 添付が制作した映像です。 ※会社・数値は架空です。 #ClaudeCode #Opus55 #Remotion
+@asei_ikarashi
+Canvas
+SVG
+GSAP
+Motion graphics
+0:32
+cooked up this teaser for lernok with opus 5.5 and remotion!
+@nehalmax
+Canvas
+SVG
+GSAP
+Motion graphics
+0:15
+I made 4 motion videos for @Shillz_Official in 3 days without opening After Effects. no templates. no stock music. no motion designer. just Claude writing code. here's exactly how, step by step (bookmark this) 【作者补充制作说明】 the stack: Claude (Opus 5.5) writes all of it Remotion turns React code into video three.js renders real 3D, so the glass actually refracts light Python writes the music I never touched a timeline. I just gave notes.
+@colecornelll
+Three.js
+Canvas
+Motion graphics
+0:25
+Motion Designers are cooked Made this with the new @claudeai Opus 5.5 + @Remotion in a few minutes 🤯 Showcasing my @futurepost extension
+@allodev
+SVG
+Explainers
+0:50
+I made this with a two sentence prompt using Opus 5.5 and Remotion.
+@AylmerTH
+Canvas
+Show 40 more videos
+1
+2
+…
+11
+POPULAR ON SKILLRY
+Popular video Skills
+All video Skills
+FREE
+Video
+1785
+1785 installs
+72
+
+Paper Cutout Story Video
+
++7
++
+FREE
+Video
+1406
+1406 installs
+54
+
+Plush Crew Launch Video
+
++7
++
+FREE
+Video
+1423
+1423 installs
+45
+
+CreatorMotion · Title Scene Takeover
+
++7
++
+Video
+1116
+1116 installs
+56
+
+Velocity-Matched UI Sting
+
++7
++
+PRICING
+Unlock every Premium Skill
+
+One plan covers every Premium Skill on Skillry: video, slides, web and images.
+
+50% OFF
+Cyber Monday: 50% off Skillry Pro
+00 : 19 : 09 : 38
+
+Cancel anytime
+
+50% OFF
+Monthly
+
+$9.99
+$19.90
+/ month
+
+Subscribe to Pro
+
+SKILLS & ACCESS
+
+500 AI credits / month
+Access all Premium Skills
+Install through MCP, CLI or the web
+Browser authorization for MCP and CLI
+50 Skill loads a day
+
+UPDATES & TERMS
+
+Ongoing Skill updates
+New Premium Skills included
+Cancel anytime
+
+Most popular
+
+Save 34% a year
+
+50% OFF
+Yearly
+
+$79
+$158
+/ year
+
+$6.58/mo · billed yearly
+
+Subscribe to Pro
+
+SKILLS & ACCESS
+
+500 AI credits / month
+Access all Premium Skills
+Install through MCP, CLI or the web
+Browser authorization for MCP and CLI
+50 Skill loads a day
+
+UPDATES & TERMS
+
+Ongoing Skill updates
+New Premium Skills included
+Cancel anytime
+
+Pay once · Founding price
+
+32% OFF
+Founding Lifetime
+
+$169
+$249
+one-time
+
+Get lifetime access
+
+SKILLS & ACCESS
+
+3,000 AI credits · never expire
+Access all Premium Skills
+Install through MCP, CLI or the web
+Browser authorization for MCP and CLI
+50 Skill loads a day
+
+UPDATES & TERMS
+
+Ongoing Skill updates
+New Premium Skills included
+No subscription or renewal bill
+Contribute Skills, make money
+Coming soon
+Compare all plans
+
+Black Friday prices on subscriptions cover the first month or year; renewals bill at the standard price.
+
+Cancel anytime. Payments are non-refundable.
+
+Commercial license · Agencies, studios & platforms
+
+Business plan
+
+Personal plans cover finished client work. Business also lets you showcase a Skill with official media and run it for customers on your own platform
+
+$399
+/ year
+
+Cancel anytime
+
+Get Business plan
+
+Commercial & client rights
+
+Use unlocked Skills across client deliverables, agencies, and commercial projects
+
+Signed license agreement
+
+Download a company-issued PDF license ready for procurement and legal review
+
+Higher quota & all agents
+
+Expanded daily download quota across MCP, CLI, and web workflows
+
+Questions about the videos
+Are the prompts really free?
+
+Yes. Every prompt the creator shared is free to read and copy, no account needed.
+
+Who made these videos?
+How are the remakes made?
+Can I cancel a subscription anytime?
+Find a Skill for your next project.
+
+Free Skills to start. Premium when you need more.
+
+Browse Skills
+See pricing
+Skillry
+
+Agent Skills designed and maintained by Skillry.
+
+Explore
+
+Skills
+MCP
+Learn
+Pricing
+Blog
+
+Categories
+
+Web design
+Product launch
+Brand identity
+Client reporting
+Social media
+Research communication
+
+By output
+
+Images
+Video
+Presentations
+Web & HTML
+
+For creators
+
+OG images
+Article illustrations
+Infographic posters
+Quote graphics
+Mascots
+Explainer videos
+Landing pages
+Portfolio sites
+All creator jobs
+
+Guides
+
+MCP documentation
+Skillry API
+Model pricing and credits
+Can Claude generate images?
+Frontend design Skills
+Claude PowerPoint
+Gamma alternative
+Remotion vs HyperFrames
+Can Claude make videos?
+Claude Motion
+Claude Motion alternatives
+
+By agent
+
+Claude Code Skills
+Codex Skills
+Cursor Skills
+GitHub Copilot Skills
+Gemini CLI Skills
+OpenCode Skills
+Antigravity Skills
+OpenClaw Skills
+Kimi Code Skills
+Trae Skills
+Grok Bot Skills
+All agents
+
+Tools
+
+Dot Avatar Maker
+iPhone Duo Mockup
+ImageMotion
+Kinetic Typography
+Logo Animation Maker
+OG Image Generator
+Animated Chart Generator
+Mockup Generator
+
+Company
+
+Affiliate program
+Privacy Policy
+Terms of Service
+Cookie Policy
+Third-Party Notices
+Support
+
+© 2026 Skillry. All Rights Reserved.
+
+MEDIA:

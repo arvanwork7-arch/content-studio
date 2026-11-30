@@ -1,0 +1,6 @@
+node_modules/
+renders/
+*.onnx
+.persian-video-studio/
+.env
+config.local.json
